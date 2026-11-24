@@ -1,0 +1,93 @@
+
+import { Link } from "react-router-dom";
+import "../App.css";
+import fotoPerfil from "../assets/perfil.jpg";
+
+function Inicio() {
+  return (
+    <>
+      <section className="hero section-container" id="inicio">
+        <div className="hero-content">
+          <div className="availability">
+            <span className="status-dot"></span>
+            DISPONIBLE PARA OPORTUNIDADES JUNIOR
+          </div>
+
+          <p className="eyebrow">HOLA, SOY</p>
+
+          <h1>Hancel Espin</h1>
+
+          <h2>
+            Desarrollador <span>Full Stack Jr.</span> | Cloud & AI
+          </h2>
+
+          <p className="hero-description">
+            Desarrollo aplicaciones web, móviles y servicios backend con
+            arquitectura limpia e integración de servicios en la nube (AWS
+            Textract, IAM). Pasante en ClearMinds.
+          </p>
+
+          <div className="hero-actions">
+            <Link className="button button-primary" to="/proyectos">
+              Explorar proyectos <span>↗</span>
+            </Link>
+
+            <a
+              className="button button-secondary"
+              href="/cv-hancel-espin.pdf"
+              download="CV_Hancel_Espin.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Descargar CV 📄
+            </a>
+
+            <a
+              className="button button-secondary"
+              href="https://github.com/HancelE93"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub ↗
+            </a>
+          </div>
+
+          <div className="hero-footer">
+            <span>⌖ Quito, Ecuador</span>
+            <span>Web · Mobile · Cloud & AI</span>
+          </div>
+        </div>
+
+        <div className="hero-visual">
+          <div className="visual-glow"></div>
+
+          <div className="photo-frame">
+            <img
+              className="photo-image"
+              src={fotoPerfil}
+              alt="Hancel Espin - Desarrollador Full Stack Jr."
+            />
+          </div>
+
+          <div className="floating-card code-card">
+            <span className="code-icon">{"</>"}</span>
+            <div>
+              <strong>Clean code</strong>
+              <small>Aprender · Crear · Mejorar</small>
+            </div>
+          </div>
+
+          <div className="floating-card tech-card">
+            <span className="tech-dot"></span>
+            <span>NestJS · AWS · React</span>
+          </div>
+
+          <div className="orbit orbit-one"></div>
+          <div className="orbit orbit-two"></div>
+        </div>
+      </section>
+    </>
+  );
+}
+
+export default Inicio;
