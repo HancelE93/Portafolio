@@ -1,3 +1,7 @@
+import cobranzasImg from "../assets/cobranzas-preview.jpg";
+import matriculasImg from "../assets/matriculas-preview.jpg";
+import cinevaultImg from "../assets/cinevault-preview.jpg";
+
 function Proyectos() {
   const proyectos = [
     {
@@ -16,6 +20,12 @@ function Proyectos() {
         "SHA-256",
       ],
       repositorio: "https://github.com/HancelE93/CMC-Cobranzas",
+      demo: "https://cmc-cobranzas.vercel.app/",
+      imagen: cobranzasImg,
+      credencialesDemo: [
+        { rol: "Admin", usuario: "admin", clave: "Admin123*" },
+        { rol: "Cobranzas", usuario: "espin", clave: "Admin123*" },
+      ],
       arte: "cobranzas-ocr",
     },
     {
@@ -26,6 +36,11 @@ function Proyectos() {
         "Aplicación web para gestionar estudiantes, matrículas y pagos. Incluye operaciones CRUD, validaciones, autenticación y comunicación entre frontend y backend.",
       tecnologias: ["React", "Spring Boot", "PostgreSQL", "JWT", "Docker"],
       repositorio: "https://github.com/HancelE93/sistema-matriculas",
+      demo: "https://sistema-matriculas-pgek-woad.vercel.app/",
+      imagen: matriculasImg,
+      credencialesDemo: [
+        { rol: "Administrador", usuario: "admin", clave: "1234" },
+      ],
       arte: "enrollment",
     },
     {
@@ -46,6 +61,8 @@ function Proyectos() {
         "Aplicación web para administrar películas con operaciones CRUD, autenticación JWT e imágenes almacenadas en la base de datos.",
       tecnologias: ["React", "Java", "Spring Boot", "PostgreSQL", "Axios"],
       repositorio: "https://github.com/HancelE93/TallerJWTPeliculas",
+      demo: "https://cinevault-peliculas.vercel.app/login",
+      imagen: cinevaultImg,
       arte: "spring",
     },
     {
@@ -221,7 +238,21 @@ function Proyectos() {
                 <span className="project-symbol">{"</>"}</span>
               </div>
 
-              <IlustracionProyecto arte={proyecto.arte} />
+              {proyecto.imagen ? (
+                <div className="project-image-wrapper">
+                  <img
+                    src={proyecto.imagen}
+                    alt={`Vista previa de ${proyecto.titulo}`}
+                    className="project-image-preview"
+                    loading="lazy"
+                  />
+                  <div className="project-image-badge">
+                    <span>Vercel Demo</span>
+                  </div>
+                </div>
+              ) : (
+                <IlustracionProyecto arte={proyecto.arte} />
+              )}
 
               <div className="project-body">
                 <h2>{proyecto.titulo}</h2>
@@ -234,14 +265,45 @@ function Proyectos() {
                   ))}
                 </div>
 
-                <a
-                  className="project-link"
-                  href={proyecto.repositorio}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Ver repositorio <span>↗</span>
-                </a>
+                <div className="project-actions">
+                  {proyecto.demo && (
+                    <a
+                      className="project-btn project-btn-demo"
+                      href={proyecto.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Demo en vivo <span>🚀</span>
+                    </a>
+                  )}
+
+                  <a
+                    className="project-btn project-btn-repo"
+                    href={proyecto.repositorio}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Repositorio <span>↗</span>
+                  </a>
+                </div>
+
+                {proyecto.credencialesDemo && (
+                  <div className="project-credentials">
+                    <div className="credentials-header">
+                      <span className="credentials-badge">🔑 ACCESO DEMO</span>
+                      <small>Credenciales para probar el sistema:</small>
+                    </div>
+                    <div className="credentials-list">
+                      {proyecto.credencialesDemo.map((cred) => (
+                        <div className="credential-item" key={cred.rol}>
+                          <span className="credential-role">{cred.rol}:</span>
+                          <code>user: <strong>{cred.usuario}</strong></code>
+                          <code>pass: <strong>{cred.clave}</strong></code>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             </article>
           ))}
