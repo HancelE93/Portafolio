@@ -1,23 +1,25 @@
 import cobranzasImg from "../assets/cobranzas-preview.jpg";
 import matriculasImg from "../assets/matriculas-preview.jpg";
 import cinevaultImg from "../assets/cinevault-preview.jpg";
+import ministockImg from "../assets/ministock-preview.png";
 
 function Proyectos() {
   const proyectos = [
     {
       numero: "01",
-      tipo: "PASANTÍA · BACKEND & CLOUD OCR",
-      titulo: "Sistema de Cobranzas y Conciliación Documental — ClearMinds",
+      tipo: "PASANTÍA · FULL STACK & OCR",
+      titulo: "CMC Cobranzas — Plataforma Financiera (ClearMinds)",
       descripcion:
-        "Módulo backend para la extracción y validación inteligente de datos en facturas electrónicas (SRI) y comprobantes de transferencias bancarias mediante Amazon Textract (FORMS y TABLES). Incluye conciliación multibanco, cruce contra base de datos multiempresa, flujo de auditoría e idempotencia con hashes SHA-256.",
+        "Plataforma empresarial de cartera, conciliación multibanco (Ecuador), facturación documental SRI y bitácora de auditoría. Implementa arquitectura hexagonal, control RBAC con JWT/cookies httpOnly y motor OCR propio con Tesseract.js + analizador heurístico en TypeScript para privacidad bancaria.",
       tecnologias: [
+        "React",
         "NestJS",
         "TypeScript",
-        "AWS Textract",
-        "AWS IAM",
+        "Prisma",
         "PostgreSQL",
-        "Arquitectura Hexagonal",
-        "SHA-256",
+        "Tesseract.js",
+        "JWT · RBAC",
+        "Docker",
       ],
       repositorio: "https://github.com/HancelE93/CMC-Cobranzas",
       demo: "https://cmc-cobranzas.vercel.app/",
@@ -31,10 +33,10 @@ function Proyectos() {
     {
       numero: "02",
       tipo: "WEB FULL STACK",
-      titulo: "Sistema de Matrículas",
+      titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
-        "Aplicación web para gestionar estudiantes, matrículas y pagos. Incluye operaciones CRUD, validaciones, autenticación y comunicación entre frontend y backend.",
-      tecnologias: ["React", "Spring Boot", "PostgreSQL", "JWT", "Docker"],
+        "Plataforma SaaS de gestión académica con validación de cédula ecuatoriana (10 dígitos), colecturía con recibos secuenciales, carnet estudiantil PVC con QR en tiempo real, dashboard ejecutivo, paleta de comandos (Ctrl+K) y arquitectura híbrida resiliente para demo en Vercel.",
+      tecnologias: ["React", "Java", "Spring Boot", "Tailwind CSS", "API REST"],
       repositorio: "https://github.com/HancelE93/sistema-matriculas",
       demo: "https://sistema-matriculas-pgek-woad.vercel.app/",
       imagen: matriculasImg,
@@ -45,13 +47,15 @@ function Proyectos() {
     },
     {
       numero: "03",
-      tipo: "BACKEND Y API",
-      titulo: "Gestor de Películas — Node.js",
+      tipo: "WEB EN TIEMPO REAL",
+      titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
-        "Backend para un catálogo de películas, con endpoints REST, operaciones CRUD e integración con PostgreSQL.",
-      tecnologias: ["Node.js", "Express", "TypeScript", "Prisma", "PostgreSQL"],
-      repositorio: "https://github.com/HancelE93/Peliculas_NodeConFronted",
-      arte: "movies",
+        "Aplicación web para gestión de inventario con operaciones CRUD completas, consultas compuestas con índices en Cloud Firestore, alertas de stock bajo y sincronización automática en tiempo real mediante onSnapshot().",
+      tecnologias: ["React", "TypeScript", "Vite", "Firebase", "Cloud Firestore"],
+      repositorio: "https://github.com/HancelE93/ministock",
+      demo: "https://ministock-silk.vercel.app/",
+      imagen: ministockImg,
+      arte: "enrollment",
     },
     {
       numero: "04",
