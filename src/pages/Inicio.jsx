@@ -10,7 +10,7 @@ function Inicio() {
         <div className="hero-content">
           <div className="availability">
             <span className="status-dot"></span>
-            DISPONIBLE PARA OPORTUNIDADES JUNIOR
+            DISPONIBLE PARA OPORTUNIDADES
           </div>
 
           <p className="eyebrow">HOLA, SOY</p>
