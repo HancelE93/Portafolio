@@ -1,5 +1,6 @@
 
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { useEffect } from "react";
+import { BrowserRouter, Routes, Route, Link, useLocation } from "react-router-dom";
 
 import "./App.css";
 
@@ -13,9 +14,20 @@ import Servicios from "./pages/Servicios";
 import Certificados from "./pages/Certificados";
 import Contacto from "./pages/Contacto";
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="portfolio">
         <Navbar />
 

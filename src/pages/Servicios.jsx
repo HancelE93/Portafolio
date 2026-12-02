@@ -6,7 +6,7 @@ const servicios = [
     titulo: "Desarrollo web",
     descripcion:
       "Páginas web y aplicaciones responsivas con interfaces modernas, navegación intuitiva y una experiencia adaptada a cada dispositivo.",
-    tecnologias: ["React", "JavaScript", "CSS"],
+    tecnologias: ["React", "TypeScript", "Tailwind CSS"],
     icono: "web",
   },
   {
@@ -21,24 +21,24 @@ const servicios = [
     numero: "03",
     titulo: "Backend y APIs",
     descripcion:
-      "Desarrollo de servicios, lógica de negocio, endpoints REST y autenticación para conectar aplicaciones y datos.",
-    tecnologias: ["Java", "Spring Boot", "Node.js"],
+      "Desarrollo de servicios, lógica de negocio, endpoints REST, WebSockets en tiempo real y autenticación RBAC para conectar aplicaciones y datos.",
+    tecnologias: ["NestJS", "Node.js", "Spring Boot", "Socket.IO"],
     icono: "backend",
   },
   {
     numero: "04",
     titulo: "Bases de datos",
     descripcion:
-      "Diseño e integración de bases de datos para organizar, consultar y gestionar la información de tus aplicaciones.",
-    tecnologias: ["PostgreSQL", "SQL", "Prisma"],
+      "Diseño e integración de bases de datos SQL y NoSQL en tiempo real para organizar, consultar y gestionar la información de tus aplicaciones.",
+    tecnologias: ["PostgreSQL", "Prisma", "Firebase"],
     icono: "database",
   },
   {
     numero: "05",
     titulo: "Automatización con IA & OCR",
     descripcion:
-      "Extracción y procesamiento inteligente de facturas electrónicas (SRI) y comprobantes con AWS Textract, flujos automatizados con n8n y despliegue de agentes de IA.",
-    tecnologias: ["AWS Textract", "n8n", "Agentes de IA", "APIs"],
+      "Extracción y procesamiento inteligente de facturas electrónicas (SRI) y comprobantes con Tesseract.js y AWS Textract, flujos automatizados con n8n y agentes de IA.",
+    tecnologias: ["Tesseract.js", "AWS Textract", "n8n", "APIs"],
     icono: "ai",
   },
 ];

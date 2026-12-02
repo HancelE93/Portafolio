@@ -129,13 +129,15 @@ function SobreMi() {
           </ul>
 
           <div className="experience-tech-chips">
+            <span>React</span>
             <span>NestJS</span>
             <span>TypeScript</span>
+            <span>Prisma</span>
+            <span>PostgreSQL</span>
+            <span>Tesseract.js</span>
             <span>AWS Textract</span>
             <span>AWS IAM</span>
-            <span>PostgreSQL</span>
             <span>Arquitectura Hexagonal</span>
-            <span>SHA-256</span>
           </div>
         </article>
       </section>

@@ -142,6 +142,49 @@ function Contacto() {
           </a>
         </article>
 
+        {/* TARJETA LINKEDIN */}
+        <article className="contact-interactive-card">
+          <div>
+            <div className="contact-card-top">
+              <div className="contact-icon-wrapper">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  style={{ width: "24px", height: "24px" }}
+                >
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+
+              <span className="contact-badge-pill">RED PROFESIONAL</span>
+            </div>
+
+            <div className="contact-card-body">
+              <h3>LinkedIn</h3>
+              <p className="contact-card-value">Hancel Espin</p>
+              <p className="contact-card-note">
+                Conecta conmigo para revisar mi trayectoria, experiencia y
+                oportunidades laborales.
+              </p>
+            </div>
+          </div>
+
+          <a
+            className="contact-card-action"
+            href="https://www.linkedin.com/in/hancel-espin-1b708a388/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Ver perfil en LinkedIn ↗
+          </a>
+        </article>
+
         {/* TARJETA DISPONIBILIDAD */}
         <article className="contact-interactive-card">
           <div>

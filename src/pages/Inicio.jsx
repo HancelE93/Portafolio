@@ -22,9 +22,9 @@ function Inicio() {
           </h2>
 
           <p className="hero-description">
-            Desarrollo aplicaciones web, móviles y servicios backend con
-            arquitectura limpia e integración de servicios en la nube (AWS
-            Textract, IAM). Pasante en ClearMinds.
+            Desarrollo aplicaciones web, móviles y servicios backend con React,
+            NestJS, Spring Boot, PostgreSQL y soluciones Cloud & OCR. Pasante de
+            desarrollo en ClearMinds.
           </p>
 
           <div className="hero-actions">
@@ -49,6 +49,15 @@ function Inicio() {
               rel="noreferrer"
             >
               GitHub ↗
+            </a>
+
+            <a
+              className="button button-secondary"
+              href="https://www.linkedin.com/in/hancel-espin-1b708a388/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn ↗
             </a>
           </div>
 

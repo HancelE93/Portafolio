@@ -2,6 +2,7 @@ import cobranzasImg from "../assets/cobranzas-preview.jpg";
 import matriculasImg from "../assets/matriculas-preview.jpg";
 import cinevaultImg from "../assets/cinevault-preview.jpg";
 import ministockImg from "../assets/ministock-preview.png";
+import mekaturnImg from "../assets/mekaturn-preview.jpg";
 
 function Proyectos() {
   const proyectos = [
@@ -32,6 +33,31 @@ function Proyectos() {
     },
     {
       numero: "02",
+      tipo: "FULL STACK · TIEMPO REAL",
+      titulo: "MekaTurn — Gestión de Turnos Automotriz",
+      descripcion:
+        "Plataforma full-stack en tiempo real para taller mecánico con portal público mobile-first, seguimiento de turnos vía WebSockets (Socket.IO), toma atómica anti-concurrencia con transacciones Prisma, diagnósticos múltiples, seguridad JWT/RBAC + Zod y panel de auditoría.",
+      tecnologias: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Socket.IO",
+        "Tailwind CSS",
+      ],
+      repositorio: "https://github.com/HancelE93/MercaTurn",
+      demo: "https://merca-turn.vercel.app/",
+      imagen: mekaturnImg,
+      credencialesDemo: [
+        { rol: "Superadmin", usuario: "1100000000", clave: "admin123" },
+        { rol: "Mecánico", usuario: "1100000001", clave: "123456" },
+      ],
+      arte: "enrollment",
+    },
+    {
+      numero: "03",
       tipo: "WEB FULL STACK",
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
@@ -46,7 +72,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "03",
+      numero: "04",
       tipo: "WEB EN TIEMPO REAL",
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
@@ -58,7 +84,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "04",
+      numero: "05",
       tipo: "WEB FULL STACK",
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
@@ -70,7 +96,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "05",
+      numero: "06",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "GymPro",
       descripcion:
@@ -80,7 +106,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "Cazador de Sabores",
       descripcion:
