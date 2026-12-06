@@ -34,6 +34,7 @@ const gruposTecnologias = [
     descripcion: "Persistencia SQL, NoSQL en tiempo real y ORM",
     tecnologias: [
       { nombre: "PostgreSQL", icono: "postgresql", color: "#4169E1" },
+      { nombre: "Supabase", icono: "supabase", color: "#3ECF8E" },
       { nombre: "SQLite", icono: "sqlite", color: "#44A7D8" },
       { nombre: "Prisma", icono: "prisma", color: "#A8B4FF" },
       { nombre: "Firebase", icono: "firebase", color: "#FFCA28" },
@@ -68,6 +69,7 @@ const gruposTecnologias = [
     tecnologias: [
       { nombre: "Axios", icono: "axios", color: "#854CDB" },
       { nombre: "Socket.IO", icono: "socketdotio/FFFFFF", color: "#FFFFFF" },
+      { nombre: "Stripe", icono: "stripe", color: "#635BFF" },
       { nombre: "Swagger / OpenAPI", icono: "swagger", color: "#85EA2D" },
     ],
   },

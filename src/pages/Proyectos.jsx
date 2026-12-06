@@ -1,10 +1,14 @@
+import { useState } from "react";
 import cobranzasImg from "../assets/cobranzas-preview.jpg";
 import matriculasImg from "../assets/matriculas-preview.jpg";
 import cinevaultImg from "../assets/cinevault-preview.jpg";
 import ministockImg from "../assets/ministock-preview.png";
 import mekaturnImg from "../assets/mekaturn-preview.jpg";
+import sporthubImg from "../assets/sporthub-preview.jpg";
 
 function Proyectos() {
+  const [activeVideo, setActiveVideo] = useState(null);
+
   const proyectos = [
     {
       numero: "01",
@@ -33,6 +37,32 @@ function Proyectos() {
     },
     {
       numero: "02",
+      tipo: "WEB & MÓVIL · PAGOS STRIPE",
+      titulo: "SportHub — Reservas & Pagos con Stripe",
+      descripcion:
+        "Monorepo Full-Stack (Web + App Móvil Expo con Deep Linking) conectado a PostgreSQL en Supabase. Incluye cálculo de precios en servidor, transacciones atómicas anti-doble reserva, Stripe Checkout, Webhooks firmados e idempotentes y reembolsos automáticos.",
+      tecnologias: [
+        "React",
+        "React Native",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Supabase",
+        "Stripe",
+      ],
+      repositorio: "https://github.com/HancelE93/reservas-stripe",
+      demo: "https://sporthub-web-drab.vercel.app/",
+      videoDemo: "/videos/sporthub-mobile.mp4",
+      imagen: sporthubImg,
+      credencialesDemo: [
+        { rol: "Demo 1-Clic", usuario: "demo@sporthub.dev", clave: "Demo1234!" },
+      ],
+      arte: "enrollment",
+    },
+    {
+      numero: "03",
       tipo: "FULL STACK · TIEMPO REAL",
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
       descripcion:
@@ -57,7 +87,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "03",
+      numero: "04",
       tipo: "WEB FULL STACK",
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
@@ -72,7 +102,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "04",
+      numero: "05",
       tipo: "WEB EN TIEMPO REAL",
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
@@ -84,7 +114,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "05",
+      numero: "06",
       tipo: "WEB FULL STACK",
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
@@ -96,7 +126,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "GymPro",
       descripcion:
@@ -106,7 +136,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "07",
+      numero: "08",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "Cazador de Sabores",
       descripcion:
@@ -307,6 +337,21 @@ function Proyectos() {
                     </a>
                   )}
 
+                  {proyecto.videoDemo && (
+                    <button
+                      type="button"
+                      className="project-btn project-btn-video"
+                      onClick={() =>
+                        setActiveVideo({
+                          titulo: proyecto.titulo,
+                          src: proyecto.videoDemo,
+                        })
+                      }
+                    >
+                      Demo Móvil <span>📱</span>
+                    </button>
+                  )}
+
                   <a
                     className="project-btn project-btn-repo"
                     href={proyecto.repositorio}
@@ -350,6 +395,45 @@ function Proyectos() {
           </a>
         </div>
       </div>
+
+      {activeVideo && (
+        <div
+          className="video-modal-overlay"
+          onClick={() => setActiveVideo(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Video demo de ${activeVideo.titulo}`}
+        >
+          <div
+            className="video-modal-card"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="video-modal-header">
+              <div>
+                <span className="video-modal-kicker">APP MÓVIL · EXPO</span>
+                <h3>{activeVideo.titulo}</h3>
+              </div>
+
+              <button
+                type="button"
+                className="video-modal-close"
+                onClick={() => setActiveVideo(null)}
+                aria-label="Cerrar video"
+              >
+                ✕
+              </button>
+            </div>
+
+            <video
+              className="video-modal-player"
+              src={activeVideo.src}
+              controls
+              autoPlay
+              playsInline
+            />
+          </div>
+        </div>
+      )}
     </main>
   );
 }

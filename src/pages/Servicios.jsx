@@ -30,7 +30,7 @@ const servicios = [
     titulo: "Bases de datos",
     descripcion:
       "Diseño e integración de bases de datos SQL y NoSQL en tiempo real para organizar, consultar y gestionar la información de tus aplicaciones.",
-    tecnologias: ["PostgreSQL", "Prisma", "Firebase"],
+    tecnologias: ["PostgreSQL", "Prisma", "Supabase", "Firebase"],
     icono: "database",
   },
   {
