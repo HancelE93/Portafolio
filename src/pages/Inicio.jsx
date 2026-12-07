@@ -34,8 +34,8 @@ function Inicio() {
 
             <a
               className="button button-secondary"
-              href="/cv-hancel-espin.pdf"
-              download="CV_Hancel_Espin.pdf"
+              href="/CVHancelERR.pdf"
+              download="CVHancelERR.pdf"
               target="_blank"
               rel="noreferrer"
             >
