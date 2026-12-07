@@ -6,7 +6,7 @@ const servicios = [
     titulo: "Desarrollo web",
     descripcion:
       "Páginas web y aplicaciones responsivas con interfaces modernas, navegación intuitiva y una experiencia adaptada a cada dispositivo.",
-    tecnologias: ["React", "TypeScript", "Tailwind CSS"],
+    tecnologias: ["React", "Angular", "TypeScript", "Tailwind CSS"],
     icono: "web",
   },
   {
@@ -22,7 +22,7 @@ const servicios = [
     titulo: "Backend y APIs",
     descripcion:
       "Desarrollo de servicios, lógica de negocio, endpoints REST, WebSockets en tiempo real y autenticación RBAC para conectar aplicaciones y datos.",
-    tecnologias: ["NestJS", "Node.js", "Spring Boot", "Socket.IO"],
+    tecnologias: ["NestJS", "Node.js", "Spring Boot", ".NET 8", "Socket.IO"],
     icono: "backend",
   },
   {
@@ -30,7 +30,7 @@ const servicios = [
     titulo: "Bases de datos",
     descripcion:
       "Diseño e integración de bases de datos SQL y NoSQL en tiempo real para organizar, consultar y gestionar la información de tus aplicaciones.",
-    tecnologias: ["PostgreSQL", "Prisma", "Supabase", "Firebase"],
+    tecnologias: ["PostgreSQL", "SQL Server", "Prisma", "Supabase", "Firebase"],
     icono: "database",
   },
   {

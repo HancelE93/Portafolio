@@ -23,8 +23,8 @@ function Inicio() {
 
           <p className="hero-description">
             Desarrollo aplicaciones web, móviles y servicios backend con React,
-            NestJS, Spring Boot, PostgreSQL y soluciones Cloud & OCR. Pasante de
-            desarrollo en ClearMinds.
+            Angular, NestJS, .NET 8, Spring Boot, PostgreSQL y soluciones Cloud
+            & OCR. Pasante de desarrollo en ClearMinds.
           </p>
 
           <div className="hero-actions">

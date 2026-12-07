@@ -5,6 +5,7 @@ import cinevaultImg from "../assets/cinevault-preview.jpg";
 import ministockImg from "../assets/ministock-preview.png";
 import mekaturnImg from "../assets/mekaturn-preview.jpg";
 import sporthubImg from "../assets/sporthub-preview.jpg";
+import expenseflowImg from "../assets/expenseflow-preview.jpg";
 
 function Proyectos() {
   const [activeVideo, setActiveVideo] = useState(null);
@@ -63,6 +64,32 @@ function Proyectos() {
     },
     {
       numero: "03",
+      tipo: "FULL STACK · ERP EMPRESARIAL",
+      titulo: "ExpenseFlow ERP — Gastos y Presupuestos",
+      descripcion:
+        "Sistema empresarial de control de gastos corporativos, viáticos, comprobantes digitales (imagen/PDF), presupuestos por departamento en tiempo real, flujo de aprobaciones RBAC (Empleado, Gerente, Admin), auditoría y exportación corporativa en Excel (.xlsx) y PDF.",
+      tecnologias: [
+        "Angular 19",
+        "C# / .NET 8",
+        "TypeScript",
+        "EF Core 8",
+        "SQL Server",
+        "JWT · RBAC",
+        "ExcelJS",
+        "jsPDF",
+      ],
+      repositorio: "https://github.com/HancelE93/Control_Inteligente_De_Gastos",
+      demo: "https://expenseflow-erp.vercel.app/login",
+      imagen: expenseflowImg,
+      credencialesDemo: [
+        { rol: "Empleado", usuario: "employee@expenseflow.dev", clave: "Demo1234!" },
+        { rol: "Gerente", usuario: "manager@expenseflow.dev", clave: "Demo1234!" },
+        { rol: "Admin", usuario: "admin@expenseflow.dev", clave: "Admin1234!" },
+      ],
+      arte: "enrollment",
+    },
+    {
+      numero: "04",
       tipo: "FULL STACK · TIEMPO REAL",
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
       descripcion:
@@ -87,7 +114,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "04",
+      numero: "05",
       tipo: "WEB FULL STACK",
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
@@ -102,7 +129,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "05",
+      numero: "06",
       tipo: "WEB EN TIEMPO REAL",
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
@@ -114,7 +141,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "WEB FULL STACK",
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
@@ -126,7 +153,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "07",
+      numero: "08",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "GymPro",
       descripcion:
@@ -136,7 +163,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "08",
+      numero: "09",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "Cazador de Sabores",
       descripcion:

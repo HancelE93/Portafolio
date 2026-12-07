@@ -11,6 +11,7 @@ const gruposTecnologias = [
       { nombre: "CSS3", icono: "css3", color: "#1572B6" },
       { nombre: "JavaScript", icono: "javascript", color: "#F7DF1E" },
       { nombre: "React", icono: "react", color: "#61DAFB" },
+      { nombre: "Angular", icono: "angular/DD0031", color: "#DD0031" },
       { nombre: "TypeScript", icono: "typescript", color: "#3178C6" },
       { nombre: "Tailwind CSS", icono: "tailwindcss", color: "#06B6D4" },
       { nombre: "Vite", icono: "vite", color: "#646CFF" },
@@ -26,6 +27,8 @@ const gruposTecnologias = [
       { nombre: "Express", icono: "express", color: "#FFFFFF" },
       { nombre: "Java", icono: "openjdk", color: "#ED8B00" },
       { nombre: "Spring Boot", icono: "springboot", color: "#6DB33F" },
+      { nombre: "C#", customSvg: "csharp", color: "#9B4993" },
+      { nombre: ".NET 8", icono: "dotnet", color: "#512BD4" },
     ],
   },
   {
@@ -34,6 +37,7 @@ const gruposTecnologias = [
     descripcion: "Persistencia SQL, NoSQL en tiempo real y ORM",
     tecnologias: [
       { nombre: "PostgreSQL", icono: "postgresql", color: "#4169E1" },
+      { nombre: "SQL Server", customSvg: "sqlserver", color: "#CC2927" },
       { nombre: "Supabase", icono: "supabase", color: "#3ECF8E" },
       { nombre: "SQLite", icono: "sqlite", color: "#44A7D8" },
       { nombre: "Prisma", icono: "prisma", color: "#A8B4FF" },
@@ -138,6 +142,20 @@ const customSvgs = {
     <>
       <path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3" />
       <path d="M8 9h8M12 9v7" />
+    </>
+  ),
+  csharp: (
+    <>
+      <path d="M10.5 7.5a5 5 0 1 0 0 9" />
+      <path d="M14.5 9.5v5M17.5 9.5v5M13 11h6M13 13.5h6" />
+    </>
+  ),
+  sqlserver: (
+    <>
+      <ellipse cx="12" cy="6" rx="7" ry="2.8" />
+      <path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6" />
+      <path d="M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6" />
+      <path d="M9 11.2h6" />
     </>
   ),
 };
