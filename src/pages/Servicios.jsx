@@ -37,8 +37,8 @@ const servicios = [
     numero: "05",
     titulo: "Automatización con IA & OCR",
     descripcion:
-      "Extracción y procesamiento inteligente de facturas electrónicas (SRI) y comprobantes con Tesseract.js y AWS Textract, flujos automatizados con n8n y agentes de IA.",
-    tecnologias: ["Tesseract.js", "AWS Textract", "n8n", "APIs"],
+      "Extracción y procesamiento inteligente de facturas y comprobantes con Tesseract.js y AWS Textract, guardrails de seguridad para agentes de IA y flujos automatizados con n8n.",
+    tecnologias: ["Tesseract.js", "AWS Textract", "Guardrails IA", "n8n"],
     icono: "ai",
   },
 ];

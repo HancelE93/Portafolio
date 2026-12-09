@@ -90,6 +90,25 @@ function Proyectos() {
     },
     {
       numero: "04",
+      tipo: "OPEN SOURCE · PAQUETE NPM & IA",
+      titulo: "openloops-secret-guards — Seguridad para Agentes IA",
+      descripcion:
+        "Librería open source en TypeScript publicada en npm para proteger agentes de IA (openloops) bloqueando API keys filtradas, claves privadas PEM, IBANs (validados con ISO 13616 mod-97) y prompt injection antes del LLM. Incluye createPatternGuard con allowlist, empaquetado dual CJS/ESM, tests con Vitest y CI/CD con npm Provenance.",
+      tecnologias: [
+        "TypeScript",
+        "AI Agents",
+        "Openloops",
+        "Vitest",
+        "tsup",
+        "GitHub Actions",
+        "npm Provenance",
+      ],
+      repositorio: "https://github.com/HancelE93/openloops-secret-guards",
+      npm: "https://www.npmjs.com/package/openloops-secret-guards",
+      arte: "npm-guard",
+    },
+    {
+      numero: "05",
       tipo: "FULL STACK · TIEMPO REAL",
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
       descripcion:
@@ -114,7 +133,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "05",
+      numero: "06",
       tipo: "WEB FULL STACK",
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
@@ -129,7 +148,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "WEB EN TIEMPO REAL",
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
@@ -141,7 +160,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "07",
+      numero: "08",
       tipo: "WEB FULL STACK",
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
@@ -153,7 +172,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "08",
+      numero: "09",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "GymPro",
       descripcion:
@@ -163,7 +182,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "09",
+      numero: "10",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "Cazador de Sabores",
       descripcion:
@@ -175,6 +194,37 @@ function Proyectos() {
   ];
 
   function IlustracionProyecto({ arte }) {
+    if (arte === "npm-guard") {
+      return (
+        <div className="project-art ocr-art">
+          <div className="ocr-scanner-beam" />
+          <div className="ocr-document">
+            <div className="ocr-doc-header">
+              <span className="ocr-tag">NPM · AI GUARDRAILS</span>
+              <span className="ocr-badge-status">MOD-97 · ZERO LLM</span>
+            </div>
+            <div className="ocr-data-rows">
+              <div className="ocr-row">
+                <span className="ocr-label">PAQUETE:</span>
+                <span className="ocr-value">openloops-secret-guards</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">FILTRO:</span>
+                <span className="ocr-value highlight">API Keys · PEM · IBAN</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">ACCIÓN:</span>
+                <span className="ocr-value verified">BLOCKED BEFORE LLM ✓</span>
+              </div>
+            </div>
+            <div className="ocr-doc-footer">
+              <span className="ocr-confidence">CJS / ESM · npm Provenance</span>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
     if (arte === "cobranzas-ocr") {
       return (
         <div className="project-art ocr-art">
@@ -361,6 +411,17 @@ function Proyectos() {
                       rel="noreferrer"
                     >
                       Demo en vivo <span>🚀</span>
+                    </a>
+                  )}
+
+                  {proyecto.npm && (
+                    <a
+                      className="project-btn project-btn-demo"
+                      href={proyecto.npm}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Paquete npm <span>📦</span>
                     </a>
                   )}
 

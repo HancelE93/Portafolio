@@ -86,6 +86,8 @@ const gruposTecnologias = [
       { nombre: "Docker", icono: "docker", color: "#2496ED" },
       { nombre: "Git", icono: "git", color: "#F05032" },
       { nombre: "GitHub", icono: "github", color: "#FFFFFF" },
+      { nombre: "GitHub Actions", icono: "githubactions", color: "#2088FF" },
+      { nombre: "npm", icono: "npm", color: "#CB3837" },
       { nombre: "Vercel", icono: "vercel", color: "#FFFFFF" },
       { nombre: "Render", icono: "render", color: "#46E3B7" },
       { nombre: "Vitest", icono: "vitest", color: "#6E9F18" },
