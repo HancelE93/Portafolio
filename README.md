@@ -41,13 +41,14 @@ El proyecto está construido con **React 19**, **React Router 7** y **Vite 8**, 
 | **01** | **CMC Cobranzas — ClearMinds** *(Pasantía)* | React · NestJS · TypeScript · Prisma · PostgreSQL · Tesseract.js · RBAC | [Vercel](https://cmc-cobranzas.vercel.app/) | [GitHub](https://github.com/HancelE93/CMC-Cobranzas) |
 | **02** | **SportHub — Reservas & Pagos Stripe** *(Web + Móvil)* | React · React Native · TypeScript · Express · Prisma · Supabase · Stripe | [Vercel](https://sporthub-web-drab.vercel.app/) | [GitHub](https://github.com/HancelE93/reservas-stripe) |
 | **03** | **ExpenseFlow ERP — Gastos Corporativos** | Angular 19 · C# / .NET 8 · EF Core 8 · SQL Server · ExcelJS · jsPDF | [Vercel](https://expenseflow-erp.vercel.app/login) | [GitHub](https://github.com/HancelE93/Control_Inteligente_De_Gastos) |
-| **04** | **openloops-secret-guards** *(Paquete npm)* | TypeScript · AI Agents · Vitest · tsup · GitHub Actions · npm Provenance | [npm](https://www.npmjs.com/package/openloops-secret-guards) | [GitHub](https://github.com/HancelE93/openloops-secret-guards) |
-| **05** | **MekaTurn — Turnos en Tiempo Real** | React · TypeScript · Node.js · Express · Prisma · PostgreSQL · Socket.IO | [Vercel](https://merca-turn.vercel.app/) | [GitHub](https://github.com/HancelE93/MercaTurn) |
-| **06** | **Sistema Integral de Matrículas** | React · Java · Spring Boot · Tailwind CSS · API REST | [Vercel](https://sistema-matriculas-pgek-woad.vercel.app/) | [GitHub](https://github.com/HancelE93/sistema-matriculas) |
-| **07** | **MiniStock — Inventario en Tiempo Real** | React · TypeScript · Vite · Firebase · Cloud Firestore | [Vercel](https://ministock-silk.vercel.app/) | [GitHub](https://github.com/HancelE93/ministock) |
-| **08** | **CineVault — Gestor de Películas** | React · Java · Spring Boot · PostgreSQL · Axios | [Vercel](https://cinevault-peliculas.vercel.app/login) | [GitHub](https://github.com/HancelE93/TallerJWTPeliculas) |
-| **09** | **GymPro** *(App Móvil)* | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/GymPro) |
-| **10** | **Cazador de Sabores** *(App Móvil)* | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/Cazador-de-SaboresApp) |
+| **04** | **DocuMind AI — Chat RAG con PDFs** | Next.js 15 · React 19 · Supabase pgvector · Gemini API · `openloops-secret-guards` | [Vercel](https://documind-rag-three.vercel.app/) | [GitHub](https://github.com/HancelE93/documind-rag) |
+| **05** | **openloops-secret-guards** *(Paquete npm)* | TypeScript · AI Agents · Vitest · tsup · GitHub Actions · npm Provenance | [npm](https://www.npmjs.com/package/openloops-secret-guards) | [GitHub](https://github.com/HancelE93/openloops-secret-guards) |
+| **06** | **MekaTurn — Turnos en Tiempo Real** | React · TypeScript · Node.js · Express · Prisma · PostgreSQL · Socket.IO | [Vercel](https://merca-turn.vercel.app/) | [GitHub](https://github.com/HancelE93/MercaTurn) |
+| **07** | **Sistema Integral de Matrículas** | React · Java · Spring Boot · Tailwind CSS · API REST | [Vercel](https://sistema-matriculas-pgek-woad.vercel.app/) | [GitHub](https://github.com/HancelE93/sistema-matriculas) |
+| **08** | **MiniStock — Inventario en Tiempo Real** | React · TypeScript · Vite · Firebase · Cloud Firestore | [Vercel](https://ministock-silk.vercel.app/) | [GitHub](https://github.com/HancelE93/ministock) |
+| **09** | **CineVault — Gestor de Películas** | React · Java · Spring Boot · PostgreSQL · Axios | [Vercel](https://cinevault-peliculas.vercel.app/login) | [GitHub](https://github.com/HancelE93/TallerJWTPeliculas) |
+| **10** | **GymPro** *(App Móvil)* | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/GymPro) |
+| **11** | **Cazador de Sabores** *(App Móvil)* | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/Cazador-de-SaboresApp) |
 
 ---
 

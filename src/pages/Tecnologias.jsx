@@ -11,6 +11,7 @@ const gruposTecnologias = [
       { nombre: "CSS3", icono: "css3", color: "#1572B6" },
       { nombre: "JavaScript", icono: "javascript", color: "#F7DF1E" },
       { nombre: "React", icono: "react", color: "#61DAFB" },
+      { nombre: "Next.js", icono: "nextdotjs/FFFFFF", color: "#FFFFFF" },
       { nombre: "Angular", icono: "angular/DD0031", color: "#DD0031" },
       { nombre: "TypeScript", icono: "typescript", color: "#3178C6" },
       { nombre: "Tailwind CSS", icono: "tailwindcss", color: "#06B6D4" },
@@ -98,6 +99,7 @@ const gruposTecnologias = [
     titulo: "IA y automatización",
     descripcion: "OCR inteligente, flujos de trabajo y agentes",
     tecnologias: [
+      { nombre: "Gemini API", icono: "googlegemini", color: "#4285F4" },
       { nombre: "Tesseract.js", customSvg: "tesseract", color: "#38BDF8" },
       { nombre: "AWS Textract", customSvg: "aws-textract", color: "#38BDF8" },
       { nombre: "n8n", icono: "n8n", color: "#FF6D5A" },

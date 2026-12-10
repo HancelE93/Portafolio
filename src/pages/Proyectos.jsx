@@ -6,6 +6,7 @@ import ministockImg from "../assets/ministock-preview.png";
 import mekaturnImg from "../assets/mekaturn-preview.jpg";
 import sporthubImg from "../assets/sporthub-preview.jpg";
 import expenseflowImg from "../assets/expenseflow-preview.jpg";
+import documindImg from "../assets/documind-preview.jpg";
 
 function Proyectos() {
   const [activeVideo, setActiveVideo] = useState(null);
@@ -90,6 +91,26 @@ function Proyectos() {
     },
     {
       numero: "04",
+      tipo: "IA GENERATIVA · RAG & GUARDRAILS",
+      titulo: "DocuMind AI — Chat RAG con PDFs & Seguridad",
+      descripcion:
+        "Aplicación Full-Stack de IA Generativa con Next.js 15, Supabase (pgvector) y Gemini API. Integra openloops-secret-guards en el servidor para bloquear API keys, llaves PEM, IBANs e intentos de Prompt Injection con 0 tokens consumidos antes de llamar al LLM, más modo dual Demo/Live y simulador de ataques.",
+      tecnologias: [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Supabase pgvector",
+        "Gemini API",
+        "openloops-secret-guards",
+        "Tailwind CSS",
+      ],
+      repositorio: "https://github.com/HancelE93/documind-rag",
+      demo: "https://documind-rag-three.vercel.app/",
+      imagen: documindImg,
+      arte: "documind-rag",
+    },
+    {
+      numero: "05",
       tipo: "OPEN SOURCE · PAQUETE NPM & IA",
       titulo: "openloops-secret-guards — Seguridad para Agentes IA",
       descripcion:
@@ -108,7 +129,7 @@ function Proyectos() {
       arte: "npm-guard",
     },
     {
-      numero: "05",
+      numero: "06",
       tipo: "FULL STACK · TIEMPO REAL",
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
       descripcion:
@@ -133,7 +154,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "WEB FULL STACK",
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
@@ -148,7 +169,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "07",
+      numero: "08",
       tipo: "WEB EN TIEMPO REAL",
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
@@ -160,7 +181,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "08",
+      numero: "09",
       tipo: "WEB FULL STACK",
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
@@ -172,7 +193,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "09",
+      numero: "10",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "GymPro",
       descripcion:
@@ -182,7 +203,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "10",
+      numero: "11",
       tipo: "APLICACIÓN MÓVIL",
       titulo: "Cazador de Sabores",
       descripcion:
@@ -194,6 +215,37 @@ function Proyectos() {
   ];
 
   function IlustracionProyecto({ arte }) {
+    if (arte === "documind-rag") {
+      return (
+        <div className="project-art ocr-art">
+          <div className="ocr-scanner-beam" />
+          <div className="ocr-document">
+            <div className="ocr-doc-header">
+              <span className="ocr-tag">RAG · PGVECTOR · GEMINI</span>
+              <span className="ocr-badge-status">GUARDRAILS ON</span>
+            </div>
+            <div className="ocr-data-rows">
+              <div className="ocr-row">
+                <span className="ocr-label">PDF CHUNKS:</span>
+                <span className="ocr-value">768d · Cosine Similarity</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">SEGURIDAD:</span>
+                <span className="ocr-value highlight">openloops-secret-guards</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">ESTADO:</span>
+                <span className="ocr-value verified">DEMO & LIVE RAG ✓</span>
+              </div>
+            </div>
+            <div className="ocr-doc-footer">
+              <span className="ocr-confidence">Next.js 15 · 0 Tokens on Block</span>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
     if (arte === "npm-guard") {
       return (
         <div className="project-art ocr-art">

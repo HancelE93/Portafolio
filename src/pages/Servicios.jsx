@@ -6,7 +6,7 @@ const servicios = [
     titulo: "Desarrollo web",
     descripcion:
       "Páginas web y aplicaciones responsivas con interfaces modernas, navegación intuitiva y una experiencia adaptada a cada dispositivo.",
-    tecnologias: ["React", "Angular", "TypeScript", "Tailwind CSS"],
+    tecnologias: ["React", "Next.js", "Angular", "TypeScript", "Tailwind CSS"],
     icono: "web",
   },
   {
@@ -37,8 +37,8 @@ const servicios = [
     numero: "05",
     titulo: "Automatización con IA & OCR",
     descripcion:
-      "Extracción y procesamiento inteligente de facturas y comprobantes con Tesseract.js y AWS Textract, guardrails de seguridad para agentes de IA y flujos automatizados con n8n.",
-    tecnologias: ["Tesseract.js", "AWS Textract", "Guardrails IA", "n8n"],
+      "Apps RAG con Gemini API y pgvector, guardrails de seguridad para agentes de IA, extracción documental con Tesseract.js/AWS Textract y flujos con n8n.",
+    tecnologias: ["Gemini API", "RAG · pgvector", "Guardrails IA", "Tesseract.js"],
     icono: "ai",
   },
 ];
