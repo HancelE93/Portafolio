@@ -18,13 +18,14 @@ function Inicio() {
           <h1>Hancel Espin</h1>
 
           <h2>
-            Desarrollador <span>Full Stack Jr.</span> | Cloud & AI
+            Desarrollador <span>Full Stack</span> | Cloud & AI
           </h2>
 
           <p className="hero-description">
             Desarrollo aplicaciones web, móviles y servicios backend con React,
-            Angular, NestJS, .NET 8, Spring Boot, PostgreSQL y soluciones Cloud
-            & OCR. Pasante de desarrollo en ClearMinds.
+            Next.js, Angular, NestJS, .NET 8, Spring Boot, PostgreSQL, SQL Server
+            y soluciones Cloud & IA (RAG / OCR). Pasante de desarrollo en
+            ClearMinds.
           </p>
 
           <div className="hero-actions">
@@ -74,7 +75,7 @@ function Inicio() {
             <img
               className="photo-image"
               src={fotoPerfil}
-              alt="Hancel Espin - Desarrollador Full Stack Jr."
+              alt="Hancel Espin - Desarrollador Full Stack"
             />
           </div>
 
@@ -88,7 +89,7 @@ function Inicio() {
 
           <div className="floating-card tech-card">
             <span className="tech-dot"></span>
-            <span>NestJS · AWS · React</span>
+            <span>TypeScript · Cloud · AI</span>
           </div>
 
           <div className="orbit orbit-one"></div>
