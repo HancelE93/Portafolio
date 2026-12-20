@@ -216,8 +216,16 @@
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 13px;
+  gap: 10px;
   margin-top: 28px;
+}
+
+.hero-actions .button {
+  min-height: 44px;
+  padding: 0 15px;
+  gap: 7px;
+  font-size: 12.5px;
+  white-space: nowrap;
 }
 
 .button {
