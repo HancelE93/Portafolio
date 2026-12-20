@@ -2,6 +2,42 @@
 import { Link } from "react-router-dom";
 import "../App.css";
 import fotoPerfil from "../assets/perfil.jpg";
+import cobranzasImg from "../assets/cobranzas-preview.jpg";
+import sporthubImg from "../assets/sporthub-preview.jpg";
+import documindImg from "../assets/documind-preview.jpg";
+
+const destacados = [
+  {
+    numero: "01",
+    tag: "PASANTÍA · NESTJS & OCR",
+    titulo: "CMC Cobranzas — ClearMinds",
+    descripcion:
+      "Plataforma financiera de cartera, conciliación multibanco, facturación SRI y motor OCR local con Tesseract.js.",
+    imagen: cobranzasImg,
+    demo: "https://cmc-cobranzas.vercel.app/",
+    techs: ["React", "NestJS", "Prisma", "PostgreSQL"],
+  },
+  {
+    numero: "02",
+    tag: "WEB & MÓVIL · STRIPE",
+    titulo: "SportHub — Reservas & Pagos",
+    descripcion:
+      "Monorepo Web + Expo con Stripe Checkout, Webhooks firmados, reembolsos automáticos y PostgreSQL en Supabase.",
+    imagen: sporthubImg,
+    demo: "https://sporthub-web-drab.vercel.app/",
+    techs: ["React", "React Native", "Stripe", "Supabase"],
+  },
+  {
+    numero: "03",
+    tag: "IA GENERATIVA · RAG & NPM",
+    titulo: "DocuMind AI — Chat RAG Seguro",
+    descripcion:
+      "Chat RAG con PDFs (Next.js 15 + pgvector + Gemini) protegido por mi librería npm openloops-secret-guards.",
+    imagen: documindImg,
+    demo: "https://documind-rag-three.vercel.app/",
+    techs: ["Next.js 15", "pgvector", "Gemini API", "npm"],
+  },
+];
 
 function Inicio() {
   return (
@@ -94,6 +130,64 @@ function Inicio() {
 
           <div className="orbit orbit-one"></div>
           <div className="orbit orbit-two"></div>
+        </div>
+      </section>
+
+      <section className="featured-home section-container">
+        <div className="featured-home-header">
+          <div>
+            <span className="section-kicker">DESTACADOS EN PRODUCCIÓN</span>
+            <h2 className="featured-home-title">
+              Proyectos <span>estrella.</span>
+            </h2>
+          </div>
+
+          <Link className="button button-secondary" to="/proyectos">
+            Ver los 11 proyectos <span>→</span>
+          </Link>
+        </div>
+
+        <div className="featured-home-grid">
+          {destacados.map((item) => (
+            <article className="featured-card" key={item.numero}>
+              <div className="featured-card-media">
+                <img
+                  src={item.imagen}
+                  alt={`Vista previa de ${item.titulo}`}
+                  loading="lazy"
+                />
+                <span className="featured-card-badge">{item.tag}</span>
+              </div>
+
+              <div className="featured-card-body">
+                <h3>{item.titulo}</h3>
+                <p>{item.descripcion}</p>
+
+                <div className="featured-card-tags">
+                  {item.techs.map((t) => (
+                    <span key={t}>{t}</span>
+                  ))}
+                </div>
+
+                <div className="featured-card-actions">
+                  <a
+                    href={item.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-btn project-btn-demo"
+                  >
+                    Demo en vivo <span>🚀</span>
+                  </a>
+                  <Link
+                    to="/proyectos"
+                    className="project-btn project-btn-repo"
+                  >
+                    Detalles <span>↗</span>
+                  </Link>
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
     </>

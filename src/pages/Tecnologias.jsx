@@ -28,6 +28,7 @@ const gruposTecnologias = [
       { nombre: "Express", icono: "express", color: "#FFFFFF" },
       { nombre: "Java", icono: "openjdk", color: "#ED8B00" },
       { nombre: "Spring Boot", icono: "springboot", color: "#6DB33F" },
+      { nombre: "Python", icono: "python", color: "#3776AB" },
       { nombre: "C#", customSvg: "csharp", color: "#9B4993" },
       { nombre: ".NET 8", icono: "dotnet", color: "#512BD4" },
     ],

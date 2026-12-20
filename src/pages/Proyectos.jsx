@@ -10,11 +10,13 @@ import documindImg from "../assets/documind-preview.jpg";
 
 function Proyectos() {
   const [activeVideo, setActiveVideo] = useState(null);
+  const [activeFilter, setActiveFilter] = useState("todos");
 
   const proyectos = [
     {
       numero: "01",
       tipo: "PASANTÍA · FULL STACK & OCR",
+      categorias: ["fullstack", "ia"],
       titulo: "CMC Cobranzas — Plataforma Financiera (ClearMinds)",
       descripcion:
         "Plataforma empresarial de cartera, conciliación multibanco (Ecuador), facturación documental SRI y bitácora de auditoría. Implementa arquitectura hexagonal, control RBAC con JWT/cookies httpOnly y motor OCR propio con Tesseract.js + analizador heurístico en TypeScript para privacidad bancaria.",
@@ -40,6 +42,7 @@ function Proyectos() {
     {
       numero: "02",
       tipo: "WEB & MÓVIL · PAGOS STRIPE",
+      categorias: ["fullstack", "movil"],
       titulo: "SportHub — Reservas & Pagos con Stripe",
       descripcion:
         "Monorepo Full-Stack (Web + App Móvil Expo con Deep Linking) conectado a PostgreSQL en Supabase. Incluye cálculo de precios en servidor, transacciones atómicas anti-doble reserva, Stripe Checkout, Webhooks firmados e idempotentes y reembolsos automáticos.",
@@ -66,6 +69,7 @@ function Proyectos() {
     {
       numero: "03",
       tipo: "FULL STACK · ERP EMPRESARIAL",
+      categorias: ["fullstack"],
       titulo: "ExpenseFlow ERP — Gastos y Presupuestos",
       descripcion:
         "Sistema empresarial de control de gastos corporativos, viáticos, comprobantes digitales (imagen/PDF), presupuestos por departamento en tiempo real, flujo de aprobaciones RBAC (Empleado, Gerente, Admin), auditoría y exportación corporativa en Excel (.xlsx) y PDF.",
@@ -92,6 +96,7 @@ function Proyectos() {
     {
       numero: "04",
       tipo: "IA GENERATIVA · RAG & GUARDRAILS",
+      categorias: ["fullstack", "ia"],
       titulo: "DocuMind AI — Chat RAG con PDFs & Seguridad",
       descripcion:
         "Aplicación Full-Stack de IA Generativa con Next.js 15, Supabase (pgvector) y Gemini API. Integra openloops-secret-guards en el servidor para bloquear API keys, llaves PEM, IBANs e intentos de Prompt Injection con 0 tokens consumidos antes de llamar al LLM, más modo dual Demo/Live y simulador de ataques.",
@@ -112,6 +117,7 @@ function Proyectos() {
     {
       numero: "05",
       tipo: "OPEN SOURCE · PAQUETE NPM & IA",
+      categorias: ["ia"],
       titulo: "openloops-secret-guards — Seguridad para Agentes IA",
       descripcion:
         "Librería open source en TypeScript publicada en npm para proteger agentes de IA (openloops) bloqueando API keys filtradas, claves privadas PEM, IBANs (validados con ISO 13616 mod-97) y prompt injection antes del LLM. Incluye createPatternGuard con allowlist, empaquetado dual CJS/ESM, tests con Vitest y CI/CD con npm Provenance.",
@@ -131,6 +137,7 @@ function Proyectos() {
     {
       numero: "06",
       tipo: "FULL STACK · TIEMPO REAL",
+      categorias: ["fullstack"],
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
       descripcion:
         "Plataforma full-stack en tiempo real para taller mecánico con portal público mobile-first, seguimiento de turnos vía WebSockets (Socket.IO), toma atómica anti-concurrencia con transacciones Prisma, diagnósticos múltiples, seguridad JWT/RBAC + Zod y panel de auditoría.",
@@ -156,6 +163,7 @@ function Proyectos() {
     {
       numero: "07",
       tipo: "WEB FULL STACK",
+      categorias: ["fullstack"],
       titulo: "Sistema Integral de Matrículas y Colecturía",
       descripcion:
         "Plataforma SaaS de gestión académica con validación de cédula ecuatoriana (10 dígitos), colecturía con recibos secuenciales, carnet estudiantil PVC con QR en tiempo real, dashboard ejecutivo, paleta de comandos (Ctrl+K) y arquitectura híbrida resiliente para demo en Vercel.",
@@ -171,6 +179,7 @@ function Proyectos() {
     {
       numero: "08",
       tipo: "WEB EN TIEMPO REAL",
+      categorias: ["fullstack"],
       titulo: "MiniStock — Inventario en Tiempo Real",
       descripcion:
         "Aplicación web para gestión de inventario con operaciones CRUD completas, consultas compuestas con índices en Cloud Firestore, alertas de stock bajo y sincronización automática en tiempo real mediante onSnapshot().",
@@ -183,6 +192,7 @@ function Proyectos() {
     {
       numero: "09",
       tipo: "WEB FULL STACK",
+      categorias: ["fullstack"],
       titulo: "Gestor de Películas — Spring Boot",
       descripcion:
         "Aplicación web para administrar películas con operaciones CRUD, autenticación JWT e imágenes almacenadas en la base de datos.",
@@ -195,6 +205,7 @@ function Proyectos() {
     {
       numero: "10",
       tipo: "APLICACIÓN MÓVIL",
+      categorias: ["movil"],
       titulo: "GymPro",
       descripcion:
         "Aplicación móvil para gestionar rutinas de ejercicio y guardar datos localmente mediante SQLite.",
@@ -205,6 +216,7 @@ function Proyectos() {
     {
       numero: "11",
       tipo: "APLICACIÓN MÓVIL",
+      categorias: ["movil"],
       titulo: "Cazador de Sabores",
       descripcion:
         "Aplicación móvil para registrar experiencias gastronómicas, añadir calificaciones, comentarios y fotografías.",
@@ -417,8 +429,34 @@ function Proyectos() {
           mis conocimientos y resolver necesidades concretas.
         </p>
 
+        <div className="project-filters" role="tablist" aria-label="Filtrar proyectos">
+          {[
+            { id: "todos", label: `Todos (${proyectos.length})` },
+            { id: "fullstack", label: "Full Stack" },
+            { id: "ia", label: "IA & Open Source" },
+            { id: "movil", label: "Móvil" },
+          ].map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={activeFilter === tab.id}
+              className={`filter-pill ${activeFilter === tab.id ? "active" : ""}`}
+              onClick={() => setActiveFilter(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+
         <div className="projects-grid">
-          {proyectos.map((proyecto) => (
+          {proyectos
+            .filter(
+              (p) =>
+                activeFilter === "todos" ||
+                p.categorias.includes(activeFilter),
+            )
+            .map((proyecto) => (
             <article className="project-card" key={proyecto.numero}>
               <div className="project-top">
                 <span className="project-index">
