@@ -4,6 +4,7 @@ import "../App.css";
 import fotoPerfil from "../assets/perfil.jpg";
 import cobranzasImg from "../assets/cobranzas-preview.jpg";
 import sporthubImg from "../assets/sporthub-preview.jpg";
+import expenseflowImg from "../assets/expenseflow-preview.jpg";
 import documindImg from "../assets/documind-preview.jpg";
 
 const destacados = [
@@ -29,6 +30,16 @@ const destacados = [
   },
   {
     numero: "03",
+    tag: "ERP CORPORATIVO · .NET 8",
+    titulo: "ExpenseFlow ERP — Gastos y Presupuestos",
+    descripcion:
+      "Sistema empresarial de control de gastos corporativos, viáticos, presupuestos por área, aprobaciones RBAC y reportes Excel/PDF.",
+    imagen: expenseflowImg,
+    demo: "https://expenseflow-erp.vercel.app/login",
+    techs: ["Angular 19", "C# / .NET 8", "EF Core 8", "SQL Server"],
+  },
+  {
+    numero: "04",
     tag: "IA GENERATIVA · RAG & NPM",
     titulo: "DocuMind AI — Chat RAG Seguro",
     descripcion:
