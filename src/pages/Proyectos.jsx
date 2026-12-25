@@ -132,6 +132,7 @@ function Proyectos() {
       ],
       repositorio: "https://github.com/HancelE93/nutrilens-ai",
       demo: "https://nutrilens-ai-jade.vercel.app/",
+      videoDemo: "/videos/nutrilens-mobile.mp4",
       imagen: nutrilensImg,
       arte: "nutrilens-ai",
     },
