@@ -11,10 +11,10 @@ const servicios = [
   },
   {
     numero: "02",
-    titulo: "Aplicaciones móviles",
+    titulo: "Aplicaciones móviles y PWA",
     descripcion:
-      "Aplicaciones móviles con pantallas intuitivas, navegación organizada y funcionalidades para gestionar información.",
-    tecnologias: ["React Native", "Expo", "SQLite"],
+      "Aplicaciones móviles y PWAs instalables con pantallas intuitivas, modo offline, cámara integrada y sincronización en la nube.",
+    tecnologias: ["React Native", "Expo", "PWA", "SQLite"],
     icono: "mobile",
   },
   {
@@ -37,8 +37,8 @@ const servicios = [
     numero: "05",
     titulo: "Automatización con IA & OCR",
     descripcion:
-      "Apps RAG con Gemini API y pgvector, guardrails de seguridad para agentes de IA, extracción documental con Tesseract.js/AWS Textract y flujos con n8n.",
-    tecnologias: ["Gemini API", "RAG · pgvector", "Guardrails IA", "Tesseract.js"],
+      "Apps RAG con Gemini API y pgvector, análisis multimodal con Gemini Vision, guardrails de seguridad para agentes, OCR con Tesseract.js y flujos con n8n.",
+    tecnologias: ["Gemini Vision", "RAG · pgvector", "Guardrails IA", "Tesseract.js"],
     icono: "ai",
   },
 ];

@@ -49,11 +49,12 @@ const gruposTecnologias = [
   },
   {
     numero: "04",
-    titulo: "Desarrollo móvil",
-    descripcion: "Aplicaciones para dispositivos móviles",
+    titulo: "Desarrollo móvil y PWA",
+    descripcion: "Aplicaciones móviles multiplataforma y PWAs instalables",
     tecnologias: [
       { nombre: "React Native", icono: "react", color: "#61DAFB" },
       { nombre: "Expo", icono: "expo", color: "#FFFFFF" },
+      { nombre: "PWA", customSvg: "pwa", color: "#5A0FC8" },
       { nombre: "TypeScript", icono: "typescript", color: "#3178C6" },
     ],
   },
@@ -161,6 +162,13 @@ const customSvgs = {
       <path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6" />
       <path d="M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6" />
       <path d="M9 11.2h6" />
+    </>
+  ),
+  pwa: (
+    <>
+      <rect x="6" y="2" width="12" height="20" rx="2.5" />
+      <path d="M10 18h4" />
+      <path d="M9.5 9.5 12 7l2.5 2.5M12 7v6" />
     </>
   ),
 };
