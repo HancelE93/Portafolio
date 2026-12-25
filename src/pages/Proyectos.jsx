@@ -7,6 +7,7 @@ import mekaturnImg from "../assets/mekaturn-preview.jpg";
 import sporthubImg from "../assets/sporthub-preview.jpg";
 import expenseflowImg from "../assets/expenseflow-preview.jpg";
 import documindImg from "../assets/documind-preview.jpg";
+import nutrilensImg from "../assets/nutrilens-preview.jpg";
 
 function Proyectos() {
   const [activeVideo, setActiveVideo] = useState(null);
@@ -116,6 +117,26 @@ function Proyectos() {
     },
     {
       numero: "05",
+      tipo: "IA MULTIMODAL · PWA",
+      categorias: ["fullstack", "ia", "movil"],
+      titulo: "NutriLens-AI — Escáner Fit & SmartPantry",
+      descripcion:
+        "Aplicación Web y PWA instalable con Service Worker y Gemini Vision para escanear etiquetas nutricionales (Fit Score 0–100, semáforo y alertas de ingredientes ocultos) o fotos de la nevera para generar recetas Fit con macros exactos. Incluye calculadora Mifflin-St Jeor, comparador lado a lado, seguimiento de agua/proteína y pruebas con node:test.",
+      tecnologias: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Gemini Vision",
+        "PWA · Service Worker",
+        "node:test",
+      ],
+      repositorio: "https://github.com/HancelE93/nutrilens-ai",
+      demo: "https://nutrilens-ai-jade.vercel.app/",
+      imagen: nutrilensImg,
+      arte: "nutrilens-ai",
+    },
+    {
+      numero: "06",
       tipo: "OPEN SOURCE · PAQUETE NPM & IA",
       categorias: ["ia"],
       titulo: "openloops-secret-guards — Seguridad para Agentes IA",
@@ -135,7 +156,7 @@ function Proyectos() {
       arte: "npm-guard",
     },
     {
-      numero: "06",
+      numero: "07",
       tipo: "FULL STACK · TIEMPO REAL",
       categorias: ["fullstack"],
       titulo: "MekaTurn — Gestión de Turnos Automotriz",
@@ -161,7 +182,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "07",
+      numero: "08",
       tipo: "WEB FULL STACK",
       categorias: ["fullstack"],
       titulo: "Sistema Integral de Matrículas y Colecturía",
@@ -177,7 +198,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "08",
+      numero: "09",
       tipo: "WEB EN TIEMPO REAL",
       categorias: ["fullstack"],
       titulo: "MiniStock — Inventario en Tiempo Real",
@@ -190,7 +211,7 @@ function Proyectos() {
       arte: "enrollment",
     },
     {
-      numero: "09",
+      numero: "10",
       tipo: "WEB FULL STACK",
       categorias: ["fullstack"],
       titulo: "Gestor de Películas — Spring Boot",
@@ -203,7 +224,7 @@ function Proyectos() {
       arte: "spring",
     },
     {
-      numero: "10",
+      numero: "11",
       tipo: "APLICACIÓN MÓVIL",
       categorias: ["movil"],
       titulo: "GymPro",
@@ -214,7 +235,7 @@ function Proyectos() {
       arte: "mobile",
     },
     {
-      numero: "11",
+      numero: "12",
       tipo: "APLICACIÓN MÓVIL",
       categorias: ["movil"],
       titulo: "Cazador de Sabores",
@@ -227,6 +248,37 @@ function Proyectos() {
   ];
 
   function IlustracionProyecto({ arte }) {
+    if (arte === "nutrilens-ai") {
+      return (
+        <div className="project-art ocr-art">
+          <div className="ocr-scanner-beam" />
+          <div className="ocr-document">
+            <div className="ocr-doc-header">
+              <span className="ocr-tag">GEMINI VISION · PWA</span>
+              <span className="ocr-badge-status">FIT SCORE 92/100</span>
+            </div>
+            <div className="ocr-data-rows">
+              <div className="ocr-row">
+                <span className="ocr-label">ESCÁNER:</span>
+                <span className="ocr-value">Etiquetas & SmartPantry</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">MACROS:</span>
+                <span className="ocr-value highlight">Mifflin-St Jeor · 0.5×–2×</span>
+              </div>
+              <div className="ocr-row">
+                <span className="ocr-label">ALERTAS:</span>
+                <span className="ocr-value verified">AZÚCARES OCULTOS ✓</span>
+              </div>
+            </div>
+            <div className="ocr-doc-footer">
+              <span className="ocr-confidence">Next.js · Service Worker · PWA</span>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
     if (arte === "documind-rag") {
       return (
         <div className="project-art ocr-art">

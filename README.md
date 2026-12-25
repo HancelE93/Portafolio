@@ -17,7 +17,7 @@
 
 <p>
   <a href="#-arquitectura-y-características">Características</a> •
-  <a href="#-proyectos-destacados">Proyectos (11)</a> •
+  <a href="#-proyectos-destacados">Proyectos (12)</a> •
   <a href="#-vista-previa-de-demos">Capturas</a> •
   <a href="#-flujo-y-estructura">Estructura</a> •
   <a href="#-ejecución-local">Instalación</a> •
@@ -110,13 +110,14 @@
 | **02** | **SportHub** | Web & Móvil · Pagos | React · React Native · Express · Prisma · Supabase · Stripe | [Vercel](https://sporthub-web-drab.vercel.app/) | [GitHub](https://github.com/HancelE93/reservas-stripe) |
 | **03** | **ExpenseFlow ERP** | Full Stack · ERP | Angular 19 · C# / .NET 8 · EF Core 8 · SQL Server · ExcelJS · jsPDF | [Vercel](https://expenseflow-erp.vercel.app/login) | [GitHub](https://github.com/HancelE93/Control_Inteligente_De_Gastos) |
 | **04** | **DocuMind AI** | IA Generativa · RAG | Next.js 15 · React 19 · Supabase `pgvector` · Gemini API · Guardrails | [Vercel](https://documind-rag-three.vercel.app/) | [GitHub](https://github.com/HancelE93/documind-rag) |
-| **05** | **openloops-secret-guards** | Open Source · npm | TypeScript · AI Agents · Vitest · tsup · GitHub Actions · Provenance | [npm](https://www.npmjs.com/package/openloops-secret-guards) | [GitHub](https://github.com/HancelE93/openloops-secret-guards) |
-| **06** | **MekaTurn** | Full Stack · Tiempo Real | React · TypeScript · Node.js · Express · Prisma · PostgreSQL · Socket.IO | [Vercel](https://merca-turn.vercel.app/) | [GitHub](https://github.com/HancelE93/MercaTurn) |
-| **07** | **Matrículas & Colecturía** | Web Full Stack | React · Java · Spring Boot · Tailwind CSS · API REST | [Vercel](https://sistema-matriculas-pgek-woad.vercel.app/) | [GitHub](https://github.com/HancelE93/sistema-matriculas) |
-| **08** | **MiniStock** | Web en Tiempo Real | React · TypeScript · Vite · Firebase · Cloud Firestore | [Vercel](https://ministock-silk.vercel.app/) | [GitHub](https://github.com/HancelE93/ministock) |
-| **09** | **CineVault** | Web Full Stack | React · Java · Spring Boot · PostgreSQL · Axios | [Vercel](https://cinevault-peliculas.vercel.app/login) | [GitHub](https://github.com/HancelE93/TallerJWTPeliculas) |
-| **10** | **GymPro** | Aplicación Móvil | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/GymPro) |
-| **11** | **Cazador de Sabores** | Aplicación Móvil | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/Cazador-de-SaboresApp) |
+| **05** | **NutriLens-AI** | IA Multimodal · PWA | Next.js · React · TypeScript · Gemini Vision · Service Worker · `node:test` | [Vercel](https://nutrilens-ai-jade.vercel.app/) | [GitHub](https://github.com/HancelE93/nutrilens-ai) |
+| **06** | **openloops-secret-guards** | Open Source · npm | TypeScript · AI Agents · Vitest · tsup · GitHub Actions · Provenance | [npm](https://www.npmjs.com/package/openloops-secret-guards) | [GitHub](https://github.com/HancelE93/openloops-secret-guards) |
+| **07** | **MekaTurn** | Full Stack · Tiempo Real | React · TypeScript · Node.js · Express · Prisma · PostgreSQL · Socket.IO | [Vercel](https://merca-turn.vercel.app/) | [GitHub](https://github.com/HancelE93/MercaTurn) |
+| **08** | **Matrículas & Colecturía** | Web Full Stack | React · Java · Spring Boot · Tailwind CSS · API REST | [Vercel](https://sistema-matriculas-pgek-woad.vercel.app/) | [GitHub](https://github.com/HancelE93/sistema-matriculas) |
+| **09** | **MiniStock** | Web en Tiempo Real | React · TypeScript · Vite · Firebase · Cloud Firestore | [Vercel](https://ministock-silk.vercel.app/) | [GitHub](https://github.com/HancelE93/ministock) |
+| **10** | **CineVault** | Web Full Stack | React · Java · Spring Boot · PostgreSQL · Axios | [Vercel](https://cinevault-peliculas.vercel.app/login) | [GitHub](https://github.com/HancelE93/TallerJWTPeliculas) |
+| **11** | **GymPro** | Aplicación Móvil | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/GymPro) |
+| **12** | **Cazador de Sabores** | Aplicación Móvil | React Native · Expo · TypeScript · SQLite | — | [GitHub](https://github.com/HancelE93/Cazador-de-SaboresApp) |
 
 ---
 

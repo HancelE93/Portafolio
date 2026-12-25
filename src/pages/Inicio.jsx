@@ -154,7 +154,7 @@ function Inicio() {
           </div>
 
           <Link className="button button-secondary" to="/proyectos">
-            Ver los 11 proyectos <span>→</span>
+            Ver los 12 proyectos <span>→</span>
           </Link>
         </div>
 
